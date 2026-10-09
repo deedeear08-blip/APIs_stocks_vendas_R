@@ -1,0 +1,1 @@
+# APIs_stocks_vendas_R
